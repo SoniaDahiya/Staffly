@@ -19,7 +19,7 @@ app = FastAPI(
 # CORS configuration
 # Default origins include the deployed Vercel frontend and localhost for dev.
 # Override via CORS_ORIGINS env var if needed.
-default_origins = "https://staffly-Soina.vercel.app,http://localhost:5173,http://localhost:3000"
+default_origins = "https://sonia-staffly.vercel.app,http://localhost:5173,http://localhost:3000"
 cors_env = os.getenv("CORS_ORIGINS", default_origins)
 origins = [o.strip() for o in cors_env.split(",") if o.strip()]
 
